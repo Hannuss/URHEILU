@@ -98,7 +98,7 @@ if (ended.length) {
   news.push({
     id: `round-${day}`,
     title: `${w} kaatoi ${l} ${Math.max(best.hg, best.ag)}–${Math.min(best.hg, best.ag)}${best.ot ? ' (' + best.ot + ')' : ''}`,
-    text: `Pelipäivän ${dateStr(rd[0].iso)} tulokset: ` + rd.map((g) => `${g.home} ${g.hg}–${g.ag}${g.ot ? ' (' + g.ot + ')' : ''} ${g.away}`).join(', ') + '.',
+    text: `Pelipäivänä ${dateStr(rd[0].iso)} pelattiin ${rd.length} ottelua. Tulokset alla.`,
     teams: [...new Set(rd.flatMap((g) => [g.home, g.away]))],
   });
 }
@@ -112,7 +112,7 @@ if (upcoming.length) {
   const day = dayKey(upcoming[0].iso), nx = upcoming.filter((g) => dayKey(g.iso) === day);
   news.push({
     id: `next-${day}`, title: `Seuraavaksi pelataan ${upcoming[0].date}`,
-    text: 'Vuorossa ' + nx.map((g) => `${g.home}–${g.away} klo ${g.time}`).join(', ') + '.',
+    text: `Pelipäivänä ${upcoming[0].date} on vuorossa ${nx.length} ottelua. Ohjelma alla.`,
     teams: [...new Set(nx.flatMap((g) => [g.home, g.away]))],
   });
 }
