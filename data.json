@@ -1,0 +1,326 @@
+{
+ "updated": "2026-12-16T20:36:17.410Z",
+ "season": 2027,
+ "standings": [
+  {
+   "team": "Lukko",
+   "rank": 1,
+   "games": 31,
+   "wins": 19,
+   "otw": 4,
+   "otl": 1,
+   "losses": 7,
+   "gf": 99,
+   "ga": 66,
+   "points": 66
+  },
+  {
+   "team": "Ilves",
+   "rank": 2,
+   "games": 32,
+   "wins": 18,
+   "otw": 5,
+   "otl": 2,
+   "losses": 7,
+   "gf": 95,
+   "ga": 62,
+   "points": 66
+  },
+  {
+   "team": "JYP",
+   "rank": 3,
+   "games": 30,
+   "wins": 15,
+   "otw": 4,
+   "otl": 4,
+   "losses": 7,
+   "gf": 93,
+   "ga": 76,
+   "points": 57
+  },
+  {
+   "team": "Jukurit",
+   "rank": 4,
+   "games": 34,
+   "wins": 14,
+   "otw": 6,
+   "otl": 2,
+   "losses": 12,
+   "gf": 84,
+   "ga": 77,
+   "points": 56
+  },
+  {
+   "team": "SaiPa",
+   "rank": 5,
+   "games": 29,
+   "wins": 15,
+   "otw": 4,
+   "otl": 2,
+   "losses": 8,
+   "gf": 94,
+   "ga": 65,
+   "points": 55
+  },
+  {
+   "team": "TPS",
+   "rank": 6,
+   "games": 32,
+   "wins": 14,
+   "otw": 4,
+   "otl": 2,
+   "losses": 12,
+   "gf": 90,
+   "ga": 91,
+   "points": 52
+  },
+  {
+   "team": "Ässät",
+   "rank": 7,
+   "games": 33,
+   "wins": 15,
+   "otw": 1,
+   "otl": 2,
+   "losses": 15,
+   "gf": 77,
+   "ga": 86,
+   "points": 49
+  },
+  {
+   "team": "K-Espoo",
+   "rank": 8,
+   "games": 33,
+   "wins": 13,
+   "otw": 2,
+   "otl": 6,
+   "losses": 12,
+   "gf": 97,
+   "ga": 85,
+   "points": 49
+  },
+  {
+   "team": "Kärpät",
+   "rank": 9,
+   "games": 32,
+   "wins": 11,
+   "otw": 4,
+   "otl": 6,
+   "losses": 11,
+   "gf": 87,
+   "ga": 99,
+   "points": 47
+  },
+  {
+   "team": "HIFK",
+   "rank": 10,
+   "games": 30,
+   "wins": 12,
+   "otw": 3,
+   "otl": 4,
+   "losses": 11,
+   "gf": 84,
+   "ga": 81,
+   "points": 46
+  },
+  {
+   "team": "Tappara",
+   "rank": 11,
+   "games": 30,
+   "wins": 12,
+   "otw": 2,
+   "otl": 5,
+   "losses": 11,
+   "gf": 77,
+   "ga": 75,
+   "points": 45
+  },
+  {
+   "team": "HPK",
+   "rank": 12,
+   "games": 31,
+   "wins": 12,
+   "otw": 4,
+   "otl": 0,
+   "losses": 15,
+   "gf": 74,
+   "ga": 78,
+   "points": 44
+  },
+  {
+   "team": "KalPa",
+   "rank": 13,
+   "games": 31,
+   "wins": 12,
+   "otw": 1,
+   "otl": 4,
+   "losses": 14,
+   "gf": 79,
+   "ga": 84,
+   "points": 42
+  },
+  {
+   "team": "Pelicans",
+   "rank": 14,
+   "games": 30,
+   "wins": 11,
+   "otw": 1,
+   "otl": 3,
+   "losses": 15,
+   "gf": 75,
+   "ga": 75,
+   "points": 38
+  },
+  {
+   "team": "Sport",
+   "rank": 15,
+   "games": 30,
+   "wins": 7,
+   "otw": 5,
+   "otl": 4,
+   "losses": 14,
+   "gf": 60,
+   "ga": 85,
+   "points": 35
+  },
+  {
+   "team": "Jokerit",
+   "rank": 16,
+   "games": 31,
+   "wins": 6,
+   "otw": 4,
+   "otl": 6,
+   "losses": 15,
+   "gf": 77,
+   "ga": 98,
+   "points": 32
+  },
+  {
+   "team": "KooKoo",
+   "rank": 17,
+   "games": 31,
+   "wins": 3,
+   "otw": 2,
+   "otl": 3,
+   "losses": 23,
+   "gf": 68,
+   "ga": 127,
+   "points": 16
+  }
+ ],
+ "results": [
+  {
+   "date": "13.12.",
+   "home": "Lukko",
+   "away": "Ilves",
+   "score": "3–2 JA",
+   "iso": "2026-12-13T16:30:00.000Z"
+  },
+  {
+   "date": "13.12.",
+   "home": "K-Espoo",
+   "away": "Jukurit",
+   "score": "3–0",
+   "iso": "2026-12-13T16:30:00.000Z"
+  },
+  {
+   "date": "13.12.",
+   "home": "JYP",
+   "away": "TPS",
+   "score": "4–3 VL",
+   "iso": "2026-12-13T16:30:00.000Z"
+  },
+  {
+   "date": "8.12.",
+   "home": "Lukko",
+   "away": "Kärpät",
+   "score": "2–4",
+   "iso": "2026-12-08T16:30:00.000Z"
+  },
+  {
+   "date": "8.12.",
+   "home": "Ilves",
+   "away": "HPK",
+   "score": "1–0",
+   "iso": "2026-12-08T16:30:00.000Z"
+  }
+ ],
+ "upcoming": [
+  {
+   "date": "18.12.",
+   "time": "18:30",
+   "iso": "2026-12-18T16:30:00.000Z",
+   "home": "Kärpät",
+   "away": "Lukko",
+   "live": false,
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "18.12.",
+   "time": "18:30",
+   "iso": "2026-12-18T16:30:00.000Z",
+   "home": "Sport",
+   "away": "Ilves",
+   "live": false,
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "18.12.",
+   "time": "19:30",
+   "iso": "2026-12-18T17:30:00.000Z",
+   "home": "Tappara",
+   "away": "HPK",
+   "live": false,
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "21.12.",
+   "time": "18:30",
+   "iso": "2026-12-21T16:30:00.000Z",
+   "home": "JYP",
+   "away": "Kärpät",
+   "live": false,
+   "hg": 0,
+   "ag": 0
+  }
+ ],
+ "news": [
+  {
+   "id": "round-2026-12-13",
+   "title": "K-Espoo kaatoi Jukurit 3–0",
+   "text": "Pelipäivän 13.12. tulokset: Lukko 3–2 (JA) Ilves, K-Espoo 3–0 Jukurit, JYP 4–3 (VL) TPS.",
+   "teams": [
+    "Lukko",
+    "Ilves",
+    "K-Espoo",
+    "Jukurit",
+    "JYP",
+    "TPS"
+   ]
+  },
+  {
+   "id": "leader-2026-12-16",
+   "title": "Lukko ja Ilves tasapisteissä kärjessä",
+   "text": "Molemmilla on 66 pistettä. Lukko on pelannut 31 ottelua ja Ilves 32.",
+   "teams": [
+    "Lukko",
+    "Ilves"
+   ]
+  },
+  {
+   "id": "next-2026-12-18",
+   "title": "Seuraavaksi pelataan perjantaina 18.12.",
+   "text": "Vuorossa Kärpät–Lukko klo 18:30, Sport–Ilves klo 18:30, Tappara–HPK klo 19:30.",
+   "teams": [
+    "Kärpät",
+    "Lukko",
+    "Sport",
+    "Ilves",
+    "Tappara",
+    "HPK"
+   ]
+  }
+ ]
+}
