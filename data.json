@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T22:16:10.905Z",
+ "updated": "2026-12-17T22:37:18.302Z",
  "season": 2027,
  "standings": [
   {
@@ -795,7 +795,7 @@
   {
    "id": "round-2026-12-17",
    "title": "KooKoo kaatoi Ilves 3–0",
-   "text": "Pelipäivän 17.12. tulokset: Ilves 0–3 KooKoo, Kärpät 2–3 (JA) K-Espoo.",
+   "text": "Pelipäivänä 17.12. pelattiin 2 ottelua. Tulokset alla.",
    "teams": [
     "Ilves",
     "KooKoo",
@@ -815,7 +815,7 @@
   {
    "id": "next-2026-12-18",
    "title": "Seuraavaksi pelataan 18.12.",
-   "text": "Vuorossa Jukurit–Jokerit klo 18:30, JYP–Ässät klo 18:30, Pelicans–TPS klo 18:30, SaiPa–HPK klo 18:30, HIFK–Lukko klo 18:30, Tappara–KalPa klo 19:30.",
+   "text": "Pelipäivänä 18.12. on vuorossa 6 ottelua. Ohjelma alla.",
    "teams": [
     "Jukurit",
     "Jokerit",
