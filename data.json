@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-18T18:27:30.569Z",
+ "updated": "2026-12-18T22:18:40.618Z",
  "season": 2027,
  "standings": [
   {
    "team": "Lukko",
-   "games": 32,
+   "games": 33,
    "wins": 23,
    "otw": 1,
    "otl": 0,
-   "losses": 8,
-   "gf": 102,
-   "ga": 67,
+   "losses": 9,
+   "gf": 106,
+   "ga": 72,
    "points": 71,
    "rank": 1
   },
@@ -28,63 +28,51 @@
   },
   {
    "team": "JYP",
-   "games": 31,
-   "wins": 16,
+   "games": 32,
+   "wins": 17,
    "otw": 3,
    "otl": 4,
    "losses": 8,
-   "gf": 94,
+   "gf": 97,
    "ga": 78,
-   "points": 58,
+   "points": 61,
    "rank": 3
   },
   {
-   "team": "Jukurit",
-   "games": 34,
-   "wins": 15,
-   "otw": 5,
-   "otl": 1,
-   "losses": 13,
-   "gf": 84,
-   "ga": 77,
-   "points": 56,
-   "rank": 4
-  },
-  {
    "team": "SaiPa",
-   "games": 29,
-   "wins": 16,
+   "games": 30,
+   "wins": 17,
    "otw": 3,
    "otl": 1,
    "losses": 9,
-   "gf": 94,
+   "gf": 98,
    "ga": 65,
-   "points": 55,
+   "points": 58,
+   "rank": 4
+  },
+  {
+   "team": "Jukurit",
+   "games": 35,
+   "wins": 15,
+   "otw": 5,
+   "otl": 1,
+   "losses": 14,
+   "gf": 88,
+   "ga": 82,
+   "points": 56,
    "rank": 5
   },
   {
    "team": "TPS",
-   "games": 32,
+   "games": 33,
    "wins": 15,
    "otw": 3,
    "otl": 1,
-   "losses": 13,
-   "gf": 90,
-   "ga": 91,
+   "losses": 14,
+   "gf": 91,
+   "ga": 93,
    "points": 52,
    "rank": 6
-  },
-  {
-   "team": "Ässät",
-   "games": 33,
-   "wins": 16,
-   "otw": 0,
-   "otl": 1,
-   "losses": 16,
-   "gf": 77,
-   "ga": 86,
-   "points": 49,
-   "rank": 7
   },
   {
    "team": "K-Espoo",
@@ -96,17 +84,29 @@
    "gf": 100,
    "ga": 87,
    "points": 49,
+   "rank": 7
+  },
+  {
+   "team": "Ässät",
+   "games": 34,
+   "wins": 16,
+   "otw": 0,
+   "otl": 1,
+   "losses": 17,
+   "gf": 77,
+   "ga": 89,
+   "points": 49,
    "rank": 8
   },
   {
    "team": "HPK",
-   "games": 32,
+   "games": 33,
    "wins": 14,
    "otw": 3,
    "otl": 0,
-   "losses": 15,
+   "losses": 16,
    "gf": 78,
-   "ga": 80,
+   "ga": 84,
    "points": 48,
    "rank": 9
   },
@@ -124,50 +124,50 @@
   },
   {
    "team": "HIFK",
-   "games": 31,
-   "wins": 12,
+   "games": 32,
+   "wins": 13,
    "otw": 3,
    "otl": 2,
    "losses": 14,
-   "gf": 87,
-   "ga": 85,
-   "points": 44,
+   "gf": 92,
+   "ga": 89,
+   "points": 47,
    "rank": 11
   },
   {
-   "team": "Tappara",
-   "games": 30,
-   "wins": 13,
-   "otw": 1,
-   "otl": 2,
-   "losses": 14,
-   "gf": 77,
-   "ga": 75,
-   "points": 43,
-   "rank": 12
-  },
-  {
    "team": "Pelicans",
-   "games": 31,
-   "wins": 13,
+   "games": 32,
+   "wins": 14,
    "otw": 0,
    "otl": 3,
    "losses": 15,
-   "gf": 79,
-   "ga": 78,
-   "points": 42,
+   "gf": 81,
+   "ga": 79,
+   "points": 45,
+   "rank": 12
+  },
+  {
+   "team": "Tappara",
+   "games": 31,
+   "wins": 13,
+   "otw": 1,
+   "otl": 3,
+   "losses": 14,
+   "gf": 78,
+   "ga": 77,
+   "points": 44,
    "rank": 13
   },
   {
    "team": "KalPa",
-   "games": 32,
+   "games": 33,
    "wins": 13,
-   "otw": 0,
+   "otw": 1,
    "otl": 3,
    "losses": 16,
-   "gf": 80,
-   "ga": 87,
-   "points": 42,
+   "gf": 82,
+   "ga": 88,
+   "points": 44,
    "rank": 14
   },
   {
@@ -184,14 +184,14 @@
   },
   {
    "team": "Jokerit",
-   "games": 32,
-   "wins": 6,
+   "games": 33,
+   "wins": 7,
    "otw": 4,
    "otl": 3,
    "losses": 19,
-   "gf": 78,
-   "ga": 101,
-   "points": 29,
+   "gf": 83,
+   "ga": 105,
+   "points": 32,
    "rank": 16
   },
   {
@@ -208,6 +208,48 @@
   }
  ],
  "results": [
+  {
+   "date": "18.12.",
+   "home": "Tappara",
+   "away": "KalPa",
+   "score": "1–2 JA",
+   "iso": "2026-12-18T17:30:00Z"
+  },
+  {
+   "date": "18.12.",
+   "home": "Jukurit",
+   "away": "Jokerit",
+   "score": "4–5",
+   "iso": "2026-12-18T16:30:00Z"
+  },
+  {
+   "date": "18.12.",
+   "home": "JYP",
+   "away": "Ässät",
+   "score": "3–0",
+   "iso": "2026-12-18T16:30:00Z"
+  },
+  {
+   "date": "18.12.",
+   "home": "Pelicans",
+   "away": "TPS",
+   "score": "2–1",
+   "iso": "2026-12-18T16:30:00Z"
+  },
+  {
+   "date": "18.12.",
+   "home": "SaiPa",
+   "away": "HPK",
+   "score": "4–0",
+   "iso": "2026-12-18T16:30:00Z"
+  },
+  {
+   "date": "18.12.",
+   "home": "HIFK",
+   "away": "Lukko",
+   "score": "5–4",
+   "iso": "2026-12-18T16:30:00Z"
+  },
   {
    "date": "17.12.",
    "home": "Ilves",
@@ -585,111 +627,9 @@
    "away": "KalPa",
    "score": "2–4",
    "iso": "2026-11-28T15:00:00Z"
-  },
-  {
-   "date": "28.11.",
-   "home": "Pelicans",
-   "away": "KooKoo",
-   "score": "7–1",
-   "iso": "2026-11-28T15:00:00Z"
-  },
-  {
-   "date": "28.11.",
-   "home": "SaiPa",
-   "away": "Jokerit",
-   "score": "4–3 JA",
-   "iso": "2026-11-28T15:00:00Z"
-  },
-  {
-   "date": "28.11.",
-   "home": "TPS",
-   "away": "K-Espoo",
-   "score": "5–4 JA",
-   "iso": "2026-11-28T15:00:00Z"
-  },
-  {
-   "date": "28.11.",
-   "home": "Ässät",
-   "away": "Kärpät",
-   "score": "3–1",
-   "iso": "2026-11-28T15:00:00Z"
-  },
-  {
-   "date": "28.11.",
-   "home": "Jukurit",
-   "away": "Lukko",
-   "score": "1–3",
-   "iso": "2026-11-28T15:00:00Z"
-  },
-  {
-   "date": "27.11.",
-   "home": "HIFK",
-   "away": "SaiPa",
-   "score": "4–3",
-   "iso": "2026-11-27T17:30:00Z"
   }
  ],
  "upcoming": [
-  {
-   "date": "18.12.",
-   "time": "18:30",
-   "iso": "2026-12-18T16:30:00Z",
-   "home": "Jukurit",
-   "away": "Jokerit",
-   "live": true,
-   "hg": 2,
-   "ag": 5
-  },
-  {
-   "date": "18.12.",
-   "time": "18:30",
-   "iso": "2026-12-18T16:30:00Z",
-   "home": "JYP",
-   "away": "Ässät",
-   "live": true,
-   "hg": 2,
-   "ag": 0
-  },
-  {
-   "date": "18.12.",
-   "time": "18:30",
-   "iso": "2026-12-18T16:30:00Z",
-   "home": "Pelicans",
-   "away": "TPS",
-   "live": true,
-   "hg": 2,
-   "ag": 1
-  },
-  {
-   "date": "18.12.",
-   "time": "18:30",
-   "iso": "2026-12-18T16:30:00Z",
-   "home": "SaiPa",
-   "away": "HPK",
-   "live": true,
-   "hg": 2,
-   "ag": 0
-  },
-  {
-   "date": "18.12.",
-   "time": "18:30",
-   "iso": "2026-12-18T16:30:00Z",
-   "home": "HIFK",
-   "away": "Lukko",
-   "live": true,
-   "hg": 4,
-   "ag": 3
-  },
-  {
-   "date": "18.12.",
-   "time": "19:30",
-   "iso": "2026-12-18T17:30:00Z",
-   "home": "Tappara",
-   "away": "KalPa",
-   "live": true,
-   "hg": 0,
-   "ag": 1
-  },
   {
    "date": "19.12.",
    "time": "17:00",
@@ -789,18 +729,86 @@
    "live": false,
    "hg": 0,
    "ag": 0
+  },
+  {
+   "date": "26.12.",
+   "time": "17:00",
+   "iso": "2026-12-26T15:00:00Z",
+   "home": "KalPa",
+   "away": "HIFK",
+   "live": false,
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "26.12.",
+   "time": "17:00",
+   "iso": "2026-12-26T15:00:00Z",
+   "home": "K-Espoo",
+   "away": "Pelicans",
+   "live": false,
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "26.12.",
+   "time": "17:00",
+   "iso": "2026-12-26T15:00:00Z",
+   "home": "Kärpät",
+   "away": "JYP",
+   "live": false,
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "26.12.",
+   "time": "17:00",
+   "iso": "2026-12-26T15:00:00Z",
+   "home": "TPS",
+   "away": "Ässät",
+   "live": false,
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "26.12.",
+   "time": "17:00",
+   "iso": "2026-12-26T15:00:00Z",
+   "home": "Sport",
+   "away": "Lukko",
+   "live": false,
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "26.12.",
+   "time": "17:00",
+   "iso": "2026-12-26T15:00:00Z",
+   "home": "Tappara",
+   "away": "KooKoo",
+   "live": false,
+   "hg": 0,
+   "ag": 0
   }
  ],
  "news": [
   {
-   "id": "round-2026-12-17",
-   "title": "KooKoo kaatoi Ilves 3–0",
-   "text": "Pelipäivänä 17.12. pelattiin 2 ottelua. Tulokset alla.",
+   "id": "round-2026-12-18",
+   "title": "SaiPa kaatoi HPK 4–0",
+   "text": "Pelipäivänä 18.12. pelattiin 6 ottelua. Tulokset alla.",
    "teams": [
-    "Ilves",
-    "KooKoo",
-    "Kärpät",
-    "K-Espoo"
+    "Tappara",
+    "KalPa",
+    "Jukurit",
+    "Jokerit",
+    "JYP",
+    "Ässät",
+    "Pelicans",
+    "TPS",
+    "SaiPa",
+    "HPK",
+    "HIFK",
+    "Lukko"
    ]
   },
   {
@@ -813,22 +821,22 @@
    ]
   },
   {
-   "id": "next-2026-12-18",
-   "title": "Seuraavaksi pelataan 18.12.",
-   "text": "Pelipäivänä 18.12. on vuorossa 6 ottelua. Ohjelma alla.",
+   "id": "next-2026-12-19",
+   "title": "Seuraavaksi pelataan 19.12.",
+   "text": "Pelipäivänä 19.12. on vuorossa 6 ottelua. Ohjelma alla.",
    "teams": [
-    "Jukurit",
-    "Jokerit",
-    "JYP",
-    "Ässät",
-    "Pelicans",
-    "TPS",
-    "SaiPa",
     "HPK",
     "HIFK",
-    "Lukko",
+    "KalPa",
     "Tappara",
-    "KalPa"
+    "KooKoo",
+    "Pelicans",
+    "Lukko",
+    "Ilves",
+    "Sport",
+    "Kärpät",
+    "Ässät",
+    "K-Espoo"
    ]
   }
  ]
