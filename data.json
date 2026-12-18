@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T22:37:18.302Z",
+ "updated": "2026-12-18T17:40:50.132Z",
  "season": 2027,
  "standings": [
   {
@@ -636,9 +636,9 @@
    "iso": "2026-12-18T16:30:00Z",
    "home": "Jukurit",
    "away": "Jokerit",
-   "live": false,
-   "hg": 0,
-   "ag": 0
+   "live": true,
+   "hg": 1,
+   "ag": 5
   },
   {
    "date": "18.12.",
@@ -646,8 +646,8 @@
    "iso": "2026-12-18T16:30:00Z",
    "home": "JYP",
    "away": "Ässät",
-   "live": false,
-   "hg": 0,
+   "live": true,
+   "hg": 1,
    "ag": 0
   },
   {
@@ -656,9 +656,9 @@
    "iso": "2026-12-18T16:30:00Z",
    "home": "Pelicans",
    "away": "TPS",
-   "live": false,
-   "hg": 0,
-   "ag": 0
+   "live": true,
+   "hg": 2,
+   "ag": 1
   },
   {
    "date": "18.12.",
@@ -666,8 +666,8 @@
    "iso": "2026-12-18T16:30:00Z",
    "home": "SaiPa",
    "away": "HPK",
-   "live": false,
-   "hg": 0,
+   "live": true,
+   "hg": 1,
    "ag": 0
   },
   {
@@ -676,9 +676,9 @@
    "iso": "2026-12-18T16:30:00Z",
    "home": "HIFK",
    "away": "Lukko",
-   "live": false,
-   "hg": 0,
-   "ag": 0
+   "live": true,
+   "hg": 2,
+   "ag": 1
   },
   {
    "date": "18.12.",
@@ -686,7 +686,7 @@
    "iso": "2026-12-18T17:30:00Z",
    "home": "Tappara",
    "away": "KalPa",
-   "live": false,
+   "live": true,
    "hg": 0,
    "ag": 0
   },
