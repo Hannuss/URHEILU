@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T17:40:50.132Z",
+ "updated": "2026-12-18T18:27:30.569Z",
  "season": 2027,
  "standings": [
   {
@@ -637,7 +637,7 @@
    "home": "Jukurit",
    "away": "Jokerit",
    "live": true,
-   "hg": 1,
+   "hg": 2,
    "ag": 5
   },
   {
@@ -647,7 +647,7 @@
    "home": "JYP",
    "away": "Ässät",
    "live": true,
-   "hg": 1,
+   "hg": 2,
    "ag": 0
   },
   {
@@ -667,7 +667,7 @@
    "home": "SaiPa",
    "away": "HPK",
    "live": true,
-   "hg": 1,
+   "hg": 2,
    "ag": 0
   },
   {
@@ -677,8 +677,8 @@
    "home": "HIFK",
    "away": "Lukko",
    "live": true,
-   "hg": 2,
-   "ag": 1
+   "hg": 4,
+   "ag": 3
   },
   {
    "date": "18.12.",
@@ -688,7 +688,7 @@
    "away": "KalPa",
    "live": true,
    "hg": 0,
-   "ag": 0
+   "ag": 1
   },
   {
    "date": "19.12.",
