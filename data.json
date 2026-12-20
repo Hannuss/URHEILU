@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T20:22:59.146Z",
+ "updated": "2026-12-20T13:48:09.631Z",
  "season": 2027,
  "standings": [
   {
@@ -636,9 +636,9 @@
    "iso": "2026-12-20T13:00:00Z",
    "home": "Jokerit",
    "away": "SaiPa",
-   "live": false,
-   "hg": 0,
-   "ag": 0
+   "live": true,
+   "hg": 1,
+   "ag": 3
   },
   {
    "date": "21.12.",
