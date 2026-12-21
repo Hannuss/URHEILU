@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T17:58:12.717Z",
+ "updated": "2026-12-21T22:19:00.325Z",
  "season": 2027,
  "standings": [
   {
@@ -63,16 +63,28 @@
    "rank": 5
   },
   {
+   "team": "Kärpät",
+   "games": 35,
+   "wins": 14,
+   "otw": 3,
+   "otl": 6,
+   "losses": 12,
+   "gf": 94,
+   "ga": 104,
+   "points": 54,
+   "rank": 6
+  },
+  {
    "team": "TPS",
-   "games": 33,
+   "games": 34,
    "wins": 15,
    "otw": 3,
    "otl": 1,
-   "losses": 14,
-   "gf": 91,
-   "ga": 93,
+   "losses": 15,
+   "gf": 92,
+   "ga": 96,
    "points": 52,
-   "rank": 6
+   "rank": 7
   },
   {
    "team": "K-Espoo",
@@ -84,18 +96,6 @@
    "gf": 103,
    "ga": 88,
    "points": 52,
-   "rank": 7
-  },
-  {
-   "team": "Kärpät",
-   "games": 34,
-   "wins": 13,
-   "otw": 3,
-   "otl": 6,
-   "losses": 12,
-   "gf": 91,
-   "ga": 103,
-   "points": 51,
    "rank": 8
   },
   {
@@ -123,6 +123,18 @@
    "rank": 10
   },
   {
+   "team": "Tappara",
+   "games": 33,
+   "wins": 14,
+   "otw": 1,
+   "otl": 4,
+   "losses": 14,
+   "gf": 83,
+   "ga": 82,
+   "points": 48,
+   "rank": 11
+  },
+  {
    "team": "HPK",
    "games": 34,
    "wins": 14,
@@ -132,18 +144,6 @@
    "gf": 80,
    "ga": 87,
    "points": 48,
-   "rank": 11
-  },
-  {
-   "team": "Tappara",
-   "games": 32,
-   "wins": 14,
-   "otw": 1,
-   "otl": 3,
-   "losses": 14,
-   "gf": 81,
-   "ga": 79,
-   "points": 47,
    "rank": 12
   },
   {
@@ -172,14 +172,14 @@
   },
   {
    "team": "Sport",
-   "games": 32,
+   "games": 33,
    "wins": 11,
-   "otw": 2,
+   "otw": 3,
    "otl": 4,
    "losses": 15,
-   "gf": 63,
-   "ga": 88,
-   "points": 41,
+   "gf": 66,
+   "ga": 90,
+   "points": 43,
    "rank": 15
   },
   {
@@ -208,6 +208,20 @@
   }
  ],
  "results": [
+  {
+   "date": "21.12.",
+   "home": "Sport",
+   "away": "Tappara",
+   "score": "3–2 JA",
+   "iso": "2026-12-21T16:30:00Z"
+  },
+  {
+   "date": "21.12.",
+   "home": "TPS",
+   "away": "Kärpät",
+   "score": "1–3",
+   "iso": "2026-12-21T16:00:00Z"
+  },
   {
    "date": "20.12.",
    "home": "Jokerit",
@@ -613,43 +627,9 @@
    "away": "Kärpät",
    "score": "3–1",
    "iso": "2026-12-02T16:30:00Z"
-  },
-  {
-   "date": "2.12.",
-   "home": "KalPa",
-   "away": "HPK",
-   "score": "5–4",
-   "iso": "2026-12-02T16:30:00Z"
-  },
-  {
-   "date": "2.12.",
-   "home": "K-Espoo",
-   "away": "SaiPa",
-   "score": "3–2",
-   "iso": "2026-12-02T16:30:00Z"
   }
  ],
  "upcoming": [
-  {
-   "date": "21.12.",
-   "time": "18:00",
-   "iso": "2026-12-21T16:00:00Z",
-   "home": "TPS",
-   "away": "Kärpät",
-   "live": false,
-   "hg": 0,
-   "ag": 0
-  },
-  {
-   "date": "21.12.",
-   "time": "18:30",
-   "iso": "2026-12-21T16:30:00Z",
-   "home": "Sport",
-   "away": "Tappara",
-   "live": false,
-   "hg": 0,
-   "ag": 0
-  },
   {
    "date": "26.12.",
    "time": "17:00",
@@ -789,16 +769,38 @@
    "live": false,
    "hg": 0,
    "ag": 0
+  },
+  {
+   "date": "29.12.",
+   "time": "18:30",
+   "iso": "2026-12-29T16:30:00Z",
+   "home": "HPK",
+   "away": "TPS",
+   "live": false,
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "29.12.",
+   "time": "18:30",
+   "iso": "2026-12-29T16:30:00Z",
+   "home": "Jokerit",
+   "away": "K-Espoo",
+   "live": false,
+   "hg": 0,
+   "ag": 0
   }
  ],
  "news": [
   {
-   "id": "round-2026-12-20",
-   "title": "SaiPa kaatoi Jokerit 7–4",
-   "text": "Pelipäivänä 20.12. pelattiin 1 ottelua. Tulokset alla.",
+   "id": "round-2026-12-21",
+   "title": "Kärpät kaatoi TPS 3–1",
+   "text": "Pelipäivänä 21.12. pelattiin 2 ottelua. Tulokset alla.",
    "teams": [
-    "Jokerit",
-    "SaiPa"
+    "Sport",
+    "Tappara",
+    "TPS",
+    "Kärpät"
    ]
   },
   {
@@ -811,14 +813,26 @@
    ]
   },
   {
-   "id": "next-2026-12-21",
-   "title": "Seuraavaksi pelataan 21.12.",
-   "text": "Pelipäivänä 21.12. on vuorossa 2 ottelua. Ohjelma alla.",
+   "id": "next-2026-12-26",
+   "title": "Seuraavaksi pelataan 26.12.",
+   "text": "Pelipäivänä 26.12. on vuorossa 8 ottelua. Ohjelma alla.",
    "teams": [
-    "TPS",
+    "Jukurit",
+    "SaiPa",
+    "KalPa",
+    "HIFK",
+    "K-Espoo",
+    "Pelicans",
     "Kärpät",
+    "JYP",
+    "TPS",
+    "Ässät",
     "Sport",
-    "Tappara"
+    "Lukko",
+    "Tappara",
+    "KooKoo",
+    "Jokerit",
+    "HPK"
    ]
   }
  ]
