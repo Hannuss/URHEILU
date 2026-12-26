@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T22:19:00.325Z",
+ "updated": "2026-12-26T17:16:45.839Z",
  "season": 2027,
  "standings": [
   {
@@ -636,9 +636,9 @@
    "iso": "2026-12-26T15:00:00Z",
    "home": "Jukurit",
    "away": "SaiPa",
-   "live": false,
-   "hg": 0,
-   "ag": 0
+   "live": true,
+   "hg": 5,
+   "ag": 3
   },
   {
    "date": "26.12.",
@@ -646,9 +646,9 @@
    "iso": "2026-12-26T15:00:00Z",
    "home": "KalPa",
    "away": "HIFK",
-   "live": false,
-   "hg": 0,
-   "ag": 0
+   "live": true,
+   "hg": 1,
+   "ag": 4
   },
   {
    "date": "26.12.",
@@ -656,9 +656,9 @@
    "iso": "2026-12-26T15:00:00Z",
    "home": "K-Espoo",
    "away": "Pelicans",
-   "live": false,
-   "hg": 0,
-   "ag": 0
+   "live": true,
+   "hg": 2,
+   "ag": 4
   },
   {
    "date": "26.12.",
@@ -666,9 +666,9 @@
    "iso": "2026-12-26T15:00:00Z",
    "home": "Kärpät",
    "away": "JYP",
-   "live": false,
-   "hg": 0,
-   "ag": 0
+   "live": true,
+   "hg": 1,
+   "ag": 5
   },
   {
    "date": "26.12.",
@@ -676,9 +676,9 @@
    "iso": "2026-12-26T15:00:00Z",
    "home": "TPS",
    "away": "Ässät",
-   "live": false,
-   "hg": 0,
-   "ag": 0
+   "live": true,
+   "hg": 3,
+   "ag": 4
   },
   {
    "date": "26.12.",
@@ -686,9 +686,9 @@
    "iso": "2026-12-26T15:00:00Z",
    "home": "Sport",
    "away": "Lukko",
-   "live": false,
-   "hg": 0,
-   "ag": 0
+   "live": true,
+   "hg": 4,
+   "ag": 1
   },
   {
    "date": "26.12.",
@@ -696,9 +696,9 @@
    "iso": "2026-12-26T15:00:00Z",
    "home": "Tappara",
    "away": "KooKoo",
-   "live": false,
-   "hg": 0,
-   "ag": 0
+   "live": true,
+   "hg": 2,
+   "ag": 2
   },
   {
    "date": "26.12.",
@@ -706,8 +706,8 @@
    "iso": "2026-12-26T15:00:00Z",
    "home": "Jokerit",
    "away": "HPK",
-   "live": false,
-   "hg": 0,
+   "live": true,
+   "hg": 3,
    "ag": 0
   },
   {
