@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="fi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kävelypäiväkirja</title>
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-180.png">
+<link rel="manifest" href="manifest.json">
+<meta name="apple-mobile-web-app-title" content="Kävely">
+<meta name="theme-color" content="#1f6b50">
+<style>
+:root{--bg:#eef2ef;--card:#fff;--ink:#14302a;--muted:#566c66;--line:#cbd8d1;--green:#1f6b50;color-scheme:light dark}
+@media(prefers-color-scheme:dark){:root{--bg:#0e1a17;--card:#172723;--ink:#e7f1ec;--muted:#9db4ab;--line:#2d433c;--green:#62c29a}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.4 system-ui,sans-serif}
+main{max-width:460px;margin:auto;padding:20px 16px 40px}
+h1{font-size:26px}h2{font-size:21px;margin:26px 0 10px}
+p{margin:4px 0;color:var(--muted)}
+.card{background:var(--card);border-radius:22px;padding:16px}
+.hero{background:linear-gradient(145deg,#1f6b50,#10382c);color:#d5eadf;border-radius:28px;padding:22px;margin-bottom:16px}
+.hero p{color:inherit}
+.hero b{font-size:80px;line-height:1.1;color:#fff}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.grid b{font-size:23px}
+label{display:block;font-weight:600;margin-bottom:10px}
+input{display:block;width:100%;min-width:0;margin-top:4px;padding:12px;font:inherit;border:0;border-radius:14px;background:var(--bg);color:var(--ink)}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+.save{width:100%;padding:15px;border-radius:99px;background:#f2a900;color:#14302a;font-weight:600}
+#week{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;text-align:center}
+#week button{padding:0;font-size:14px}
+.col{display:flex;align-items:flex-end;height:110px;margin:6px 15%;background:var(--bg);border-radius:99px;overflow:hidden}
+.col i{width:100%;background:var(--green);border-radius:99px}
+#week [aria-pressed=true]{font-weight:700}
+#week [aria-pressed=true] i{background:#f2a900}
+ul{list-style:none;margin:0;padding:0}
+li{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:8px 0}
+li+li{border-top:1px solid var(--line)}
+svg{display:block;width:100%;touch-action:pan-y}
+</style>
+</head>
+<body>
+<main>
+  <h1>Kävelypäiväkirja</h1>
+  <section class="hero"><b id="today"></b> km tänään<p id="todayInfo"></p></section>
+
+  <form class="card" id="form" novalidate>
+    <label>Päivä<input id="date" type="date"></label>
+    <div class="grid">
+      <label>Kilometrit<input id="km" inputmode="decimal" placeholder="3,5"></label>
+      <label>Aika (min)<input id="min" inputmode="numeric" placeholder="45"></label>
+    </div>
+    <button class="save">Tallenna kävely</button>
+    <p id="msg" role="status"></p>
+  </form>
+
+  <h2>Viimeiset 7 päivää</h2>
+  <p id="weekInfo"></p>
+  <div class="card" id="week"></div>
+
+  <h2 id="dayTitle"></h2>
+  <div class="card"><ul id="list"></ul></div>
+
+  <h2>Kilometrien kertymä</h2>
+  <div class="card">
+    <svg id="chart" viewBox="0 0 340 200" role="img" aria-label="Kertyneet kilometrit tässä ja edellisessä kuussa"></svg>
+    <p><b style="color:#f07d1a">━ <span id="m0"></span></b> &emsp; <b style="color:#2f93a3">━ <span id="m1"></span></b></p>
+    <p id="tip"></p>
+  </div>
+
+  <h2>Laskelmat</h2>
+  <div class="grid" id="calc"></div>
+
+  <details>
+    <summary style="cursor:pointer;padding:16px 0;font-weight:600">Näytä kaikki laskelmat</summary>
+    <div class="grid" id="more"></div>
+    <p>Kaikki yhteensä</p>
+    <p class="card" id="all"></p>
+  </details>
+</main>
+
+<script>
+const KEY = 'walks';
+const $ = id => document.getElementById(id);
+const el = (tag, props = {}, ...children) => {
+  const node = Object.assign(document.createElement(tag), props);
+  node.append(...children);
+  return node;
+};
+
+const iso = d => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+const dayFrom = (offset, base = new Date()) => new Date(base.getFullYear(), base.getMonth(), base.getDate() + offset);
+const num = n => n.toLocaleString('fi-FI', { maximumFractionDigits: 1 });
+const sum = (list, key) => list.reduce((total, w) => total + w[key], 0);
+const duration = m => m < 60 ? `${m} min` : `${Math.floor(m / 60)} h ${m % 60} min`;
+const summary = list => list.length
+  ? `${num(sum(list, 'km'))} km, ${duration(sum(list, 'min'))}, ${num(sum(list, 'min') / sum(list, 'km'))} min/km`
+  : 'Ei vielä kävelyjä.';
+const onDay = date => walks.filter(w => w.date === date);
+
+function load() {
+  try { return JSON.parse(localStorage.getItem(KEY)) || []; }
+  catch { return []; }
+}
+
+function save(next) {
+  try {
+    localStorage.setItem(KEY, JSON.stringify(next));
+    walks = next;
+    return true;
+  } catch {
+    $('msg').textContent = 'Tallennus ei onnistunut. Tarkista selaimen asetukset.';
+    return false;
+  }
+}
+
+let walks = load();
+let selected = iso(new Date());
+let chartDay = null;
+let confirmId = null;
+
+function render() {
+  const today = onDay(iso(new Date()));
+  $('today').textContent = num(sum(today, 'km'));
+  $('todayInfo').textContent = today.length ? summary(today) : 'Lisää päivän ensimmäinen kävely alta.';
+  $('all').textContent = summary(walks);
+  renderWeek();
+  renderDay();
+  renderChart();
+  renderStats();
+}
+
+function renderWeek() {
+  const days = Array.from({ length: 7 }, (_, i) => {
+    const date = dayFrom(i - 6);
+    return { date, key: iso(date), km: sum(onDay(iso(date)), 'km') };
+  });
+  const max = Math.max(1, ...days.map(d => d.km));
+  $('week').replaceChildren(...days.map(({ date, key, km }) => {
+    const bar = el('i');
+    bar.style.height = `${km / max * 100}%`;
+    const button = el('button', { type: 'button', onclick: () => { selected = $('date').value = key; render(); } },
+      el('div', { textContent: km ? num(km) : '–' }),
+      el('div', { className: 'col' }, bar),
+      el('div', { textContent: date.toLocaleDateString('fi-FI', { weekday: 'short' }) }));
+    button.setAttribute('aria-pressed', key === selected);
+    return button;
+  }));
+  $('weekInfo').textContent = summary(walks.filter(w => days.some(d => d.key === w.date)));
+}
+
+function renderDay() {
+  $('dayTitle').textContent = new Date(`${selected}T12:00`)
+    .toLocaleDateString('fi-FI', { weekday: 'long', day: 'numeric', month: 'numeric' });
+  const rows = onDay(selected).map(w => el('li', {}, summary([w]), el('button', {
+    type: 'button',
+    textContent: confirmId === w.id ? 'Vahvista poisto' : 'Poista',
+    onclick: () => {
+      if (confirmId !== w.id) confirmId = w.id;
+      else save(walks.filter(x => x.id !== w.id));
+      render();
+    }
+  })));
+  $('list').replaceChildren(...(rows.length ? rows : [el('li', { textContent: 'Ei kävelyjä tälle päivälle.' })]));
+}
+
+function renderChart() {
+  const now = new Date();
+  const [current, previous] = [0, -1].map(offset => {
+    const first = new Date(now.getFullYear(), now.getMonth() + offset, 1);
+    const length = offset ? new Date(now.getFullYear(), now.getMonth(), 0).getDate() : now.getDate();
+    let total = 0;
+    return Array.from({ length }, (_, i) => total += sum(onDay(iso(dayFrom(i, first))), 'km'));
+  });
+  const max = Math.ceil(Math.max(4, ...current, ...previous) / 4) * 4;
+  const x = day => 8 + (day - 1) * 9.8;
+  const y = km => 172 - km / max * 160;
+  const day = chartDay || now.getDate();
+
+  const grid = [0, 1, 2, 3, 4].map(i => max * i / 4)
+    .map(v => `<path d="M8 ${y(v)}H302" stroke="var(--line)"/><text x="308" y="${y(v) + 4}">${num(v)}</text>`);
+  const labels = [1, 5, 10, 15, 20, 25, 31]
+    .map(d => `<text x="${x(d)}" y="192" text-anchor="middle">${d}</text>`);
+  const series = [[previous, '#2f93a3'], [current, '#f07d1a']].map(([values, color]) =>
+    `<polyline fill="none" stroke="${color}" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" points="${values.map((v, i) => `${x(i + 1)},${y(v)}`).join(' ')}"/>` +
+    (day <= values.length ? `<circle cx="${x(day)}" cy="${y(values[day - 1])}" r="4" fill="${color}"/>` : ''));
+
+  $('chart').innerHTML = `<g fill="var(--muted)" font-size="11">${[...grid, ...labels].join('')}<path d="M${x(day)} 12V172" stroke="var(--muted)" stroke-dasharray="3 3"/>${series.join('')}</g>`;
+  const value = list => day <= list.length ? `${num(list[day - 1])} km` : '–';
+  const [m0, m1] = [0, -1].map(o => new Date(now.getFullYear(), now.getMonth() + o, 1).toLocaleDateString('fi-FI', { month: 'long' }));
+  $('m0').textContent = m0;
+  $('m1').textContent = m1;
+  $('tip').textContent = `${day}. päivään mennessä: ${m0} ${value(current)}, ${m1} ${value(previous)}`;
+}
+
+function renderStats() {
+  const now = new Date();
+  const month = iso(now).slice(0, 7);
+  const lastMonth = iso(new Date(now.getFullYear(), now.getMonth() - 1, 1)).slice(0, 7);
+  const monthKm = sum(walks.filter(w => w.date.startsWith(month) && w.date <= iso(now)), 'km');
+  const lastKm = sum(walks.filter(w => w.date.startsWith(lastMonth) && Number(w.date.slice(8)) <= now.getDate()), 'km');
+  const perDay = {};
+  walks.forEach(w => perDay[w.date] = (perDay[w.date] || 0) + w.km);
+
+  let cursor = perDay[iso(now)] ? now : dayFrom(-1);
+  let streak = 0;
+  while (perDay[iso(cursor)]) { streak++; cursor = dayFrom(-1, cursor); }
+
+  const km = sum(walks, 'km');
+  const ifAny = text => walks.length ? text() : '–';
+  const diff = monthKm - lastKm;
+  const monthLength = new Date(now.getFullYear(), now.getMonth() + 1, 0).getDate();
+
+  $('calc').replaceChildren(...[
+    ['Keskinopeus', ifAny(() => `${num(km / sum(walks, 'min') * 60)} km/h`)],
+    ['Keskimäärin / kävely', ifAny(() => `${num(km / walks.length)} km`)],
+    ['Pisin kävely', ifAny(() => `${num(Math.max(...walks.map(w => w.km)))} km`)],
+    ['Paras päivä', ifAny(() => `${num(Math.max(...Object.values(perDay)))} km`)],
+    ['Päiviä putkeen', streak],
+    ['Tämä kuu', `${num(monthKm)} km`],
+    ['Ero edelliseen kuuhun samaan päivään mennessä', `${diff > 0 ? '+' : ''}${num(diff)} km`],
+    ['Kuun ennuste nykytahdilla', `${num(monthKm / now.getDate() * monthLength)} km`]
+  ].map(([name, value]) => el('div', { className: 'card' }, el('p', { textContent: name }), el('b', { textContent: value }))));
+  const cards = [...$('calc').children];
+  $('calc').replaceChildren(...[0, 5, 4, 7].map(i => cards[i]));
+  $('more').replaceChildren(...[1, 2, 3, 6].map(i => cards[i]));
+}
+
+$('date').value = selected;
+$('date').onchange = e => {
+  if (e.target.value) { selected = e.target.value; render(); }
+};
+
+$('chart').onclick = e => {
+  const box = $('chart').getBoundingClientRect();
+  const day = Math.round(((e.clientX - box.left) / box.width * 340 - 8) / 9.8) + 1;
+  chartDay = Math.min(31, Math.max(1, day));
+  renderChart();
+};
+
+$('form').onsubmit = e => {
+  e.preventDefault();
+  const km = Number($('km').value.replace(',', '.'));
+  const min = Math.round(Number($('min').value.replace(',', '.')));
+  const date = $('date').value;
+  if (!date || !(km > 0 && km < 200) || !(min > 0 && min <= 1440)) {
+    $('msg').textContent = 'Tarkista päivä, kilometrit ja minuutit.';
+    return;
+  }
+  if (!save([...walks, { id: Date.now().toString(36), date, km, min }])) return;
+  selected = date;
+  $('km').value = $('min').value = '';
+  $('msg').textContent = 'Kävely tallennettu.';
+  render();
+};
+
+render();
+</script>
+</body>
+</html>
